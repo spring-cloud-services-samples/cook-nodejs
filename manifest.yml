@@ -1,0 +1,8 @@
+applications:
+  - name: cook
+    random-route: true
+    memory: 64M
+    services:
+      - cook-config-server
+    env:
+      NODE_ENV: development
