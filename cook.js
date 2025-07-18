@@ -4,6 +4,7 @@ import env from './environment/index.js';
 
 const cook = express();
 
+let x;
 let properties = {};
 config
   .load()
