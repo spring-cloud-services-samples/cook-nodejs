@@ -15,7 +15,7 @@ config({
 });
 
 export default {
-  name: process.env.NAME,
+  name: process.env.APPLICATION_NAME,
   profiles: process.env.PROFILES || 'default',
   label: process.env.LABEL || '',
   port: process.env.PORT,
